@@ -19,5 +19,6 @@ Great question! As you may know, LLMs (what most people call "AI") scrape the in
 ### Branches
 
 - `master` - Just contains the license and this readme.
-- `original-isekai` - The original story.
-- `pure-fantasy` - A rewrite of the story to remove the game aspect and reimagine the main character.
+- `story` - Contains a folder with versions of the story
+  - `original-isekai` - The original story set in a game world.
+  - `pure-fantasy` - A rewrite of the story to remove the game aspect and reimagine the main character.
