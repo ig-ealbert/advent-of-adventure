@@ -28,7 +28,7 @@ After returning home to find and fill my flask, I went to visit Bob again.
 
 "Happy to help a paying customer!"
 
-I bought a bit of campfire food in case the journey through the desert took more than one night. He sure had a way of inducing purchases.
+I bought some trail mix in case the journey through the desert took more than one night. He sure had a way of inducing purchases.
 
 "Thanks for letting me know about the new quest from the mayor. I took it, and I'm kind of unsure how to proceed. There are trolls protesting in the western part of the city, and it's a hit for the city's merchants. The trolls say their goblin neighbors are training to start a war. I wasn't able to independently verify that, as a guard sent me right back to the city when I used the portal. My plan for now is to go through the Dusty Desert to see what the trolls saw, whatever made them decide to occupy the Merchants' Manor. Reasonable?"
 
