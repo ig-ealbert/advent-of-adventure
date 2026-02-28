@@ -32,7 +32,7 @@ I knocked politely on the door, then entered when I found it unlocked.
 
 "You mentioned it died recently. What do you make of that?"
 
-"Yes, yes. Death has a certain smell to it. Fluffy got a good whiff and estimated it at about two and a half weeks. This coincides with the time that the protests started in the Dusty Desert, and the goblins started mobilizing troops, right? The trolls are pacifists, not murderers. The goblins would have started training their military well before killing a dragon, right? Given those things, I suspect that neither the goblins nor the trolls are to blame for this death, although the dragons may not have that insight. They are likely coming to look for their kin. When they find them dead, who knows what will happen. Rage, definitely. War, possibly. Will it even be possible to calm their fiery tempers?"
+"Yes, yes. Death has a certain smell to it. Fluffy got a good whiff and estimated it at about three weeks. This coincides with the time that the protests started in the Dusty Desert, and the goblins started mobilizing troops, right? The trolls are pacifists, not murderers. The goblins would have started training their military well before killing a dragon, right? Given those things, I suspect that neither the goblins nor the trolls are to blame for this death, although the dragons may not have that insight. They are likely coming to look for their kin. When they find them dead, who knows what will happen. Rage, definitely. War, possibly. Will it even be possible to calm their fiery tempers?"
 
 "It sounds like knowing what happened to the dragon would be helpful. Is that something a druid would be able to do? To summon the dragon spirit and ask?"
 
@@ -54,7 +54,7 @@ I thanked the Nekomancer, returned to the Fungal Forest, and took the portal bac
 
 "We have our own question for you, Catsby, but I guess that can wait until you're done. What did you find out?" Bubs seemed slightly antsy to ask his question. While it was polite to let me go first, I was curious. I detected an incoming joke.
 
-"Well, I consulted with a druid who was, without going into too much detail, able to infiltrate the caves and find out the reason why the goblins started militarizing two and a half weeks ago."
+"Well, I consulted with a druid who was, without going into too much detail, able to infiltrate the caves and find out the reason why the goblins started militarizing three weeks ago."
 
 "That's incredible, gaining access to the Cavernous Cliffs under such a heavy guard!" Gruk interrupted. "Oh, I know, I know! I betcha there was some massive treasure hoard in there! Goblins didn't want to part with it."
 
