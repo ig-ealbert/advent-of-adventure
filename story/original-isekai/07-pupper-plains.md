@@ -8,7 +8,7 @@ I went outside the church to ensure that any lingering smoke smell dissipated be
 
 "Yes, thanks to your guidance." I meant that sarcastically at first, but realized he had indeed warned me about the sandwurm. "I went to observe the goblin military patrols, and confirmed what you told me. I stuck around until dawn and that was when I heard the command, 'look to the skies!'. They continued their military exercises after that. Any idea what that means?"
 
-"Uhhhh… the sun is rising!" Gruk did have a point.
+"Uhhhh... the sun is rising!" Gruk did have a point.
 
 "As my companion here says, it is a beautiful sight watching the sun rise." Bubs seemed to enjoy the thought.
 

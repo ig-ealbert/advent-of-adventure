@@ -8,7 +8,7 @@ I went outside the church to ensure that any lingering smoke smell dissipated be
 
 "Yes, thanks to your guidance." I meant that sarcastically at first, but recalled he had indeed warned me about the sandwurm. "I went to observe the goblin military patrols, and confirmed what you told me. I stuck around until dawn and that was when I heard the command, 'look to the skies!'. They continued their military exercises after that. Any idea what that means?"
 
-"Uhhhh… the sun is rising!" Gruk did have a point.
+"Uhhhh... the sun is rising!" Gruk did have a point.
 
 "As my companion here says, it is a beautiful sight watching the sun rise." Bubs seemed to enjoy the thought.
 
@@ -96,6 +96,8 @@ Since it would likely take at least a day for the report to be completed, I deci
 
 During the afternoon, I took the portal back to the city. Remembering my reason for visiting the Pupper Plains, I went to give the mayor the advance notice of the incoming report. The mayor would send a messenger to find me in the city once it was received. It would probably arrive tomorrow. Since I had the rest of the day free, I retrieved my lute from my house and went back to Bob's cafe to perform for the evening crowd.
 
+🎵
+
 _Oh to be a yak_
 
 _With not a worry in the world_
@@ -111,6 +113,8 @@ _With no idea why_
 _I keep munching on grass_
 
 _And staring into the sky_
+
+🎵
 
 The next morning, I was approached by the mayor's messenger. The report had arrived. I went over to the mayor's house to retrieve it.
 
